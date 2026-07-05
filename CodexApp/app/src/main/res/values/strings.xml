@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">静刻</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_timer">计时</string>
+    <string name="nav_profile">我的</string>
+    <string name="today_todos">今日待办</string>
+    <string name="add_todo">新增</string>
+    <string name="focus_timer">专注计时</string>
+    <string name="daily_quote">今日一句</string>
+</resources>

@@ -1,0 +1,24 @@
+# APK
+*.apk
+*.apk.idsig
+
+# Keystore (敏感信息)
+*.jks
+*.keystore
+
+# Android 构建产物
+app/build/
+build/
+.gradle/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# Gradle 缓存（wrapper 文件夹及其文件应提交）
+.gradle/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 简洁的 "C" 字母 + 勾选 图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C67.3,30 78,40.7 78,54 C78,67.3 67.3,78 54,78 C40.7,78 30,67.3 30,54 C30,40.7 40.7,30 54,30 Z M54,36 C44.1,36 36,44.1 36,54 C36,63.9 44.1,72 54,72 C63.9,72 72,63.9 72,54 C72,44.1 63.9,36 54,36 Z M49.5,60.8 L42.3,53.5 L45.1,50.7 L49.5,55.1 L62.4,42.2 L65.2,45 L49.5,60.8 Z" />
+</vector>
